@@ -1,0 +1,54 @@
+{
+	"compilerOptions": {
+		"incremental": false,
+		"target": "es2020",
+		"lib": ["esnext", "dom"],
+		"module": "esnext",
+		"moduleResolution": "node",
+
+		"rootDir": "./",
+		"outDir": "build",
+		"baseUrl": "src",
+		"paths": {
+			"@/*": ["./*"],
+			"@test/*": ["./../test/*"]
+		},
+
+		"allowJs": true,
+		"checkJs": true,
+		"declaration": true,
+		"declarationMap": false,
+		"removeComments": false,
+		"stripInternal": true,
+		"isolatedModules": false,
+		"esModuleInterop": true,
+		"resolveJsonModule": true,
+		"skipLibCheck": true,
+
+		"strict": true,
+		"strictNullChecks": true,
+		"strictFunctionTypes": true,
+		"strictBindCallApply": true,
+		"strictPropertyInitialization": true,
+		"alwaysStrict": true,
+		"noImplicitAny": true,
+		"noImplicitThis": true,
+		"noImplicitReturns": true,
+		"noImplicitOverride": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"noFallthroughCasesInSwitch": true,
+		"noUncheckedIndexedAccess": true,
+		"noPropertyAccessFromIndexSignature": true,
+		"noStrictGenericChecks": false,
+		"allowUnreachableCode": false,
+		"allowSyntheticDefaultImports": true,
+		"preserveConstEnums": true,
+		"useUnknownInCatchVariables": true,
+		"exactOptionalPropertyTypes": false,
+		"forceConsistentCasingInFileNames": true,
+		"downlevelIteration": false
+	},
+	"include": ["src/**/*", "test/**/*", "rollup.config.ts", "eslint.config.ts"],
+	"exclude": ["node_modules/**", "build/**", "coverage/**"]
+}
