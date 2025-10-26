@@ -44,6 +44,8 @@
 		"allowUnreachableCode": false,
 		"allowSyntheticDefaultImports": true,
 		"preserveConstEnums": true,
+		"emitDecoratorMetadata": true,
+		"experimentalDecorators": true,
 		"useUnknownInCatchVariables": true,
 		"exactOptionalPropertyTypes": false,
 		"forceConsistentCasingInFileNames": true,
